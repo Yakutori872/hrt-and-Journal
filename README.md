@@ -6,8 +6,8 @@ hrt-and-Journal: record and harm reduction
 
 | 文件 | 大小 | SHA256 |
 | --- | --- | --- |
-| [hrt-and-Journal-2.8.2-zhCN-memorial.apk](../../releases/download/v2.8.2/hrt-and-Journal-2.8.2-zhCN-memorial.apk) | 45,204,598 B | `C59412A0…45B39` |
-| [hrt-and-Journal-2.8.2-zhCN-source.zip](../../releases/download/v2.8.2/hrt-and-Journal-2.8.2-zhCN-source.zip) | 54,631,831 B | `1596358D…67AB8` |
+| [hrt-and-Journal-2.8.2-zhCN-memorial.apk](https://github.com/Yakutori872/hrt-and-Journal/releases/download/v2.8.2/hrt-and-Journal-2.8.2-zhCN-memorial.apk) | 45,204,598 B | `C59412A0…45B39` |
+| [hrt-and-Journal-2.8.2-zhCN-source.zip](https://github.com/Yakutori872/hrt-and-Journal/releases/download/v2.8.2/hrt-and-Journal-2.8.2-zhCN-source.zip) | 54,631,831 B | `1596358D…67AB8` |
 
 完整 SHA256:
 
