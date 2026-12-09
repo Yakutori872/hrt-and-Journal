@@ -2,7 +2,7 @@
 
 hrt-and-Journal: record and harm reduction
 
-## 下载 / Downloads — 2.8.2 中文译文纪念版
+## hrt-and-Journal 2.8.2 中文译文纪念版
 
 | 文件 | 大小 | SHA256 |
 | --- | --- | --- |
